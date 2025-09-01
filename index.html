@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>愛媛県立西条農業高等学校 | 公式サイト</title>
+  <meta name="description" content="愛媛県立西条農業高等学校の公式サイト。学科紹介、教育活動、西農日記、入試情報、アクセス、問い合わせなど。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Skip Link -->
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <!-- Header / Nav -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="西条農業高校トップへ">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=120&h=120&fit=crop&auto=format" alt="" class="brand-logo" />
+        <span class="brand-text">愛媛県立<br>西条農業高等学校</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="メニューを開く">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="メインメニュー">
+        <ul>
+          <li><a href="#news">お知らせ</a></li>
+          <li><a href="#about">学校紹介</a></li>
+          <li><a href="#departments">学科紹介</a></li>
+          <li><a href="#projects">教育活動</a></li>
+          <li><a href="#diary">西農日記</a></li>
+          <li><a href="#admission">入試情報</a></li>
+          <li><a href="#access">アクセス</a></li>
+          <li><a href="#contact">問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h1>地域と耕す、未来を育む。</h1>
+        <p>西条の豊かな自然とともに「学ぶ・創る・つなぐ」。体験的な学びで、農業の可能性を世界へ。</p>
+        <div class="hero-cta">
+          <a href="#departments" class="btn primary">学科を知る</a>
+          <a href="#diary" class="btn ghost">西農日記</a>
+        </div>
+      </div>
+      <figure class="hero-visual ratio-16x9">
+        <img src="https://images.unsplash.com/photo-1568598035424-7070b67317d2?w=1600&auto=format&fit=crop" alt="校内実習の風景" class="img-cover">
+      </figure>
+    </div>
+  </section>
+
+  <main id="main">
+    <!-- Highlights -->
+    <section class="highlights">
+      <div class="container grid-3">
+        <div class="stat-card">
+          <p class="stat">100<span>年以上</span></p>
+          <p class="label">歴史と伝統</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat">3</p>
+          <p class="label">専門学科</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat">95<span>%</span></p>
+          <p class="label">進学・就職決定</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- News -->
+    <section id="news" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>お知らせ</h2>
+          <div class="news-controls">
+            <select id="newsFilter" aria-label="カテゴリで絞り込み">
+              <option value="all">すべて</option>
+              <option value="event">行事</option>
+              <option value="notice">連絡</option>
+              <option value="admission">入試</option>
+              <option value="media">メディア</option>
+            </select>
+            <a class="link-more" href="#" aria-label="お知らせ一覧へ">一覧を見る →</a>
+          </div>
+        </div>
+        <ul id="newsList" class="news-list" aria-live="polite"></ul>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section alt">
+      <div class="container grid-2">
+        <div>
+          <h2>学校紹介</h2>
+          <p>本校は、地域と連携した実践的な学びを通して、次代の農業と食、環境を担う人材を育成します。校訓は「創造・誠実・敬愛」。多様なフィールドでの体験学習と、生徒主体のプロジェクトが特徴です。</p>
+          <ul class="check">
+            <li>地域課題解決に向けたプロジェクト学習</li>
+            <li>産学官と協働する実証・商品化の取組</li>
+            <li>探究活動・発表会・外部コンテスト</li>
+          </ul>
+        </div>
+        <figure class="ratio-4x3 radius-xl shadow">
+          <img src="https://images.unsplash.com/photo-1500937386664-56f3d2b4e62b?w=1200&auto=format&fit=crop" alt="学校外観のイメージ" class="img-cover">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Departments -->
+    <section id="departments" class="section">
+      <div class="container">
+        <h2>学科紹介</h2>
+        <div class="tabs" role="tablist" aria-label="学科タブ">
+          <button class="tab active" role="tab" aria-selected="true" aria-controls="tab-a" id="tab-a-btn">食農科学科</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="tab-b" id="tab-b-btn">環境工学科</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="tab-c" id="tab-c-btn">生活デザイン科</button>
+        </div>
+
+        <div id="tab-a" class="tab-panel active" role="tabpanel" aria-labelledby="tab-a-btn">
+          <div class="grid-2 gap-xl">
+            <div>
+              <h3>食農科学科</h3>
+              <p>作物・野菜・果樹・畜産・食品など、農と食の循環を総合的に学びます。圃場・温室・加工実習室での体験に加え、流通・販売まで一気通貫で実践します。</p>
+              <ul class="dot">
+                <li>栽培・育種・土壌・病害虫・食品加工</li>
+                <li>6次産業化・マーケティング・販売実習</li>
+                <li>地域特産を活かした商品開発</li>
+              </ul>
+            </div>
+            <figure class="ratio-16x9 radius-xl shadow">
+              <img src="https://images.unsplash.com/photo-1506806732259-39c2d0268443?w=1600&auto=format&fit=crop" alt="農場実習の様子" class="img-cover">
+            </figure>
+          </div>
+        </div>
+
+        <div id="tab-b" class="tab-panel" role="tabpanel" aria-labelledby="tab-b-btn">
+          <div class="grid-2 gap-xl">
+            <div>
+              <h3>環境工学科</h3>
+              <p>環境保全・エネルギー・施設園芸・機械・ICTなど、持続可能な農業を支える技術を学びます。ドローンやセンサーを用いた精密農業にも挑戦します。</p>
+              <ul class="dot">
+                <li>土木・施設・機械・電気の基礎</li>
+                <li>環境測定とデータ活用</li>
+                <li>スマート農業（IoT・AI・ドローン）</li>
+              </ul>
+            </div>
+            <figure class="ratio-16x9 radius-xl shadow">
+              <img src="https://images.unsplash.com/photo-1493256338651-d82f7acb2b01?w=1600&auto=format&fit=crop" alt="環境・設備の学習" class="img-cover">
+            </figure>
+          </div>
+        </div>
+
+        <div id="tab-c" class="tab-panel" role="tabpanel" aria-labelledby="tab-c-btn">
+          <div class="grid-2 gap-xl">
+            <div>
+              <h3>生活デザイン科</h3>
+              <p>食生活・被服・住居・福祉など「くらし」をデザインし、地域の暮らしを支える力を育てます。商品企画や地域イベントの運営にも携わります。</p>
+              <ul class="dot">
+                <li>調理・栄養・食品衛生</li>
+                <li>被服製作・デザイン・マーケティング</li>
+                <li>地域福祉・保育・生活科学</li>
+              </ul>
+            </div>
+            <figure class="ratio-16x9 radius-xl shadow">
+              <img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?w=1600&auto=format&fit=crop" alt="生活デザインの学習" class="img-cover">
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section alt">
+      <div class="container">
+        <h2>教育活動・プロジェクト</h2>
+        <div class="cards grid-3">
+          <article class="card">
+            <figure class="ratio-4x3">
+              <img class="img-cover" src="https://images.unsplash.com/photo-1604908554027-7620f3d6fe8c?w=1200&auto=format&fit=crop" alt="商品開発の様子">
+            </figure>
+            <div class="card-body">
+              <h3>地域食材の6次化</h3>
+              <p>特産品を活かした加工・パッケージ・販売までを一貫して実践。マーケットでの販売実習も行います。</p>
+            </div>
+          </article>
+          <article class="card">
+            <figure class="ratio-4x3">
+              <img class="img-cover" src="https://images.unsplash.com/photo-1559632694-6b1d1f383f56?w=1200&auto=format&fit=crop" alt="スマート農業の様子">
+            </figure>
+            <div class="card-body">
+              <h3>スマート農業</h3>
+              <p>センサーやドローンでデータを取得し、生育予測と環境制御に活用。省力化と収量安定化を学びます。</p>
+            </div>
+          </article>
+          <article class="card">
+            <figure class="ratio-4x3">
+              <img class="img-cover" src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1200&auto=format&fit=crop" alt="探究発表会の様子">
+            </figure>
+            <div class="card-body">
+              <h3>探究・発表</h3>
+              <p>学科横断の課題研究を行い、成果を学内外で発表。地域連携イベントにも出展します。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Diary -->
+    <section id="diary" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>西農日記</h2>
+          <a class="link-more" href="#" aria-label="西農日記一覧へ">もっと見る →</a>
+        </div>
+        <div id="diaryGrid" class="grid-3 diary-grid"></div>
+      </div>
+    </section>
+
+    <!-- Admission -->
+    <section id="admission" class="section alt">
+      <div class="container grid-2 gap-xl">
+        <div>
+          <h2>入試情報（概要）</h2>
+          <ol class="timeline">
+            <li><span>①</span> 学校説明会・体験入学</li>
+            <li><span>②</span> 出願期間</li>
+            <li><span>③</span> 学力検査・面接等</li>
+            <li><span>④</span> 合格発表</li>
+          </ol>
+          <p class="note">※ 詳細な日程・募集要項は、必ず公式発表をご確認ください。</p>
+          <div class="cta-row">
+            <a href="#contact" class="btn primary">資料請求・問い合わせ</a>
+            <a href="#access" class="btn ghost">交通アクセス</a>
+          </div>
+        </div>
+        <figure class="ratio-1x1 radius-xl shadow">
+          <img class="img-cover" src="https://images.unsplash.com/photo-1556767576-cfba2f015a5a?w=1200&auto=format&fit=crop" alt="説明会のイメージ">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Access -->
+    <section id="access" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2>アクセス</h2>
+          <p>〒XXXX-XXXX　愛媛県西条市〇〇〇〇〇〇</p>
+          <ul class="dot">
+            <li>最寄駅：〇〇駅から徒歩15分</li>
+            <li>バス：〇〇線「〇〇」下車すぐ</li>
+            <li>自転車通学用駐輪場あり</li>
+          </ul>
+          <p class="note">※ 住所・交通は実際の情報に差し替えてください。</p>
+        </div>
+        <div class="map-embed ratio-16x9 radius-xl shadow">
+          <!-- 実運用ではGoogle Maps等の埋め込みに差し替え -->
+          <iframe title="学校周辺地図（ダミー）" srcdoc="
+            <style>body{margin:0;font:16px sans-serif;display:grid;place-items:center;height:100vh}</style>
+            <div>地図をここに埋め込み</div>
+          "></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section alt">
+      <div class="container grid-2">
+        <div>
+          <h2>問い合わせ</h2>
+          <p>入試・学校見学・教育活動に関するご質問は、以下フォームよりお問い合わせください。</p>
+          <ul class="check">
+            <li>原則、平日9:00-17:00に対応します。</li>
+            <li>内容により返信にお時間をいただく場合があります。</li>
+          </ul>
+        </div>
+        <form id="contactForm" class="form" novalidate>
+          <label>
+            お名前
+            <input type="text" name="name" required placeholder="例：西条 太郎">
+          </label>
+          <label>
+            メールアドレス
+            <input type="email" name="email" required placeholder="example@example.com">
+          </label>
+          <label>
+            件名
+            <input type="text" name="subject" required placeholder="お問い合わせ件名">
+          </label>
+          <label>
+            内容
+            <textarea name="message" rows="6" required placeholder="お問い合わせ内容を入力"></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn primary">送信する</button>
+            <p id="formMsg" class="form-msg" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">愛媛県立 西条農業高等学校</p>
+        <p>© <span id="year"></span> Saijo Agricultural High School</p>
+      </div>
+      <nav aria-label="フッターメニュー">
+        <ul class="footer-nav">
+          <li><a href="#news">お知らせ</a></li>
+          <li><a href="#about">学校紹介</a></li>
+          <li><a href="#departments">学科紹介</a></li>
+          <li><a href="#admission">入試情報</a></li>
+          <li><a href="#contact">問い合わせ</a></li>
+        </ul>
+      </nav>
+      <div class="footer-links">
+        <a href="#" aria-label="プライバシーポリシー">プライバシーポリシー</a>
+        <a href="#" aria-label="サイトポリシー">サイトポリシー</a>
+      </div>
+    </div>
+    <button id="toTop" class="to-top" aria-label="ページ上部へ">↑</button>
+  </footer>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
